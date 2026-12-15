@@ -2,17 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-14T20:00Z",
-      "gameDate": "2026-12-14T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Brentford",
       "away": "Newcastle United",
       "homeScore": null,
@@ -1553,17 +1542,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-14T20:00Z",
-      "gameDate": "2026-12-14T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Sevilla",
       "away": "Racing Santander",
       "homeScore": null,
@@ -2748,6 +2726,116 @@
       "status": "scheduled",
       "time": "2027-03-07T20:00Z",
       "gameDate": "2027-03-07T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Alavés",
+      "away": "Sevilla",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Athletic Club",
+      "away": "Valencia",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Barcelona",
+      "away": "Deportivo",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Elche",
+      "away": "Villarreal",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Getafe",
+      "away": "Real Sociedad",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Málaga",
+      "away": "Rayo Vallecano",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Osasuna",
+      "away": "Celta Vigo",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Racing Santander",
+      "away": "Atlético Madrid",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Betis",
+      "away": "Levante",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Espanyol",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
       "winner": null
     },
     {
@@ -4039,28 +4127,6 @@
     },
     {
       "league": "Serie A",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-14T17:30Z",
-      "gameDate": "2026-12-14T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Monza",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-14T19:45Z",
-      "gameDate": "2026-12-14T19:45Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
       "home": "Frosinone",
       "away": "Lazio",
       "homeScore": null,
@@ -4501,13 +4567,13 @@
     },
     {
       "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Torino",
+      "home": "Parma",
+      "away": "Internazionale",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-15T17:30Z",
+      "gameDate": "2027-01-15T17:30Z",
       "winner": null
     },
     {
@@ -4517,8 +4583,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-15T19:45Z",
+      "gameDate": "2027-01-15T19:45Z",
       "winner": null
     },
     {
@@ -4528,19 +4594,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Genoa",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-16T14:00Z",
+      "gameDate": "2027-01-16T14:00Z",
       "winner": null
     },
     {
@@ -4550,19 +4605,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Lecce",
-      "away": "Udinese",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-16T17:00Z",
+      "gameDate": "2027-01-16T17:00Z",
       "winner": null
     },
     {
@@ -4572,19 +4616,19 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-16T19:45Z",
+      "gameDate": "2027-01-16T19:45Z",
       "winner": null
     },
     {
       "league": "Serie A",
-      "home": "Parma",
-      "away": "Internazionale",
+      "home": "Lecce",
+      "away": "Udinese",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-17T11:30Z",
+      "gameDate": "2027-01-17T11:30Z",
       "winner": null
     },
     {
@@ -4594,8 +4638,30 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
+      "time": "2027-01-17T14:00Z",
+      "gameDate": "2027-01-17T14:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Torino",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-17T17:00Z",
+      "gameDate": "2027-01-17T17:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Juventus",
+      "away": "Genoa",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-17T19:45Z",
+      "gameDate": "2027-01-17T19:45Z",
       "winner": null
     },
     {
@@ -4605,19 +4671,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-17T20:00Z",
-      "gameDate": "2027-01-17T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "AS Roma",
-      "away": "Udinese",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
+      "time": "2027-01-18T19:45Z",
+      "gameDate": "2027-01-18T19:45Z",
       "winner": null
     },
     {
@@ -4627,41 +4682,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Como",
-      "away": "Napoli",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Fiorentina",
-      "away": "Sassuolo",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Frosinone",
-      "away": "AC Milan",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
+      "time": "2027-01-22T19:45Z",
+      "gameDate": "2027-01-22T19:45Z",
       "winner": null
     },
     {
@@ -4671,30 +4693,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Internazionale",
-      "away": "Venezia",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Cagliari",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
+      "time": "2027-01-23T14:00Z",
+      "gameDate": "2027-01-23T14:00Z",
       "winner": null
     },
     {
@@ -4704,8 +4704,74 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
+      "time": "2027-01-23T14:00Z",
+      "gameDate": "2027-01-23T14:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Internazionale",
+      "away": "Venezia",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-23T17:00Z",
+      "gameDate": "2027-01-23T17:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "AS Roma",
+      "away": "Udinese",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-23T19:45Z",
+      "gameDate": "2027-01-23T19:45Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Fiorentina",
+      "away": "Sassuolo",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-24T11:30Z",
+      "gameDate": "2027-01-24T11:30Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Como",
+      "away": "Napoli",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-24T14:00Z",
+      "gameDate": "2027-01-24T14:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "AC Milan",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-24T17:00Z",
+      "gameDate": "2027-01-24T17:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Juventus",
+      "away": "Cagliari",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-24T19:45Z",
+      "gameDate": "2027-01-24T19:45Z",
       "winner": null
     },
     {
@@ -4715,8 +4781,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-24T20:00Z",
-      "gameDate": "2027-01-24T20:00Z",
+      "time": "2027-01-25T19:45Z",
+      "gameDate": "2027-01-25T19:45Z",
       "winner": null
     },
     {
@@ -5377,6 +5443,116 @@
       "status": "scheduled",
       "time": "2027-03-07T20:00Z",
       "gameDate": "2027-03-07T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Sassuolo",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Bologna",
+      "away": "Napoli",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Cagliari",
+      "away": "Fiorentina",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Como",
+      "away": "Udinese",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "Monza",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Genoa",
+      "away": "AS Roma",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Lazio",
+      "away": "Juventus",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Parma",
+      "away": "Lecce",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Torino",
+      "away": "Internazionale",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
+      "winner": null
+    },
+    {
+      "league": "Serie A",
+      "home": "Venezia",
+      "away": "Atalanta",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-14T18:00Z",
+      "gameDate": "2027-03-14T18:00Z",
       "winner": null
     },
     {
@@ -6370,5 +6546,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-14T23:30:23.896Z"
+  "updatedAt": "2026-12-15T17:01:24.666Z"
 }
