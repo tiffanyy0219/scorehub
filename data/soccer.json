@@ -1762,24 +1762,13 @@
     },
     {
       "league": "La Liga",
-      "home": "Alavés",
-      "away": "Real Sociedad",
+      "home": "Elche",
+      "away": "Getafe",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Athletic Club",
-      "away": "Villarreal",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-08T20:00Z",
+      "gameDate": "2027-01-08T20:00Z",
       "winner": null
     },
     {
@@ -1789,8 +1778,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-09T13:00Z",
+      "gameDate": "2027-01-09T13:00Z",
       "winner": null
     },
     {
@@ -1800,19 +1789,41 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-09T15:15Z",
+      "gameDate": "2027-01-09T15:15Z",
       "winner": null
     },
     {
       "league": "La Liga",
-      "home": "Elche",
-      "away": "Getafe",
+      "home": "Valencia",
+      "away": "Málaga",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-09T17:30Z",
+      "gameDate": "2027-01-09T17:30Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Levante",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-09T20:00Z",
+      "gameDate": "2027-01-09T20:00Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Alavés",
+      "away": "Real Sociedad",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-10T13:00Z",
+      "gameDate": "2027-01-10T13:00Z",
       "winner": null
     },
     {
@@ -1822,8 +1833,19 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-10T15:15Z",
+      "gameDate": "2027-01-10T15:15Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Athletic Club",
+      "away": "Villarreal",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-10T17:30Z",
+      "gameDate": "2027-01-10T17:30Z",
       "winner": null
     },
     {
@@ -1839,35 +1861,13 @@
     },
     {
       "league": "La Liga",
-      "home": "Real Madrid",
-      "away": "Levante",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Sevilla",
       "away": "Celta Vigo",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Valencia",
-      "away": "Málaga",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-10T20:00Z",
-      "gameDate": "2027-01-10T20:00Z",
+      "time": "2027-01-11T20:00Z",
+      "gameDate": "2027-01-11T20:00Z",
       "winner": null
     },
     {
@@ -6546,5 +6546,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-16T08:02:06.145Z"
+  "updatedAt": "2026-12-16T18:54:12.108Z"
 }
