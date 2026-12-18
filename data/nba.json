@@ -2246,20 +2246,20 @@
     },
     {
       "league": "NBA",
-      "home": "Boston Celtics",
-      "away": "Houston Rockets",
+      "home": "New York Knicks",
+      "away": "Denver Nuggets",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-12T00:30Z",
-      "gameDate": "2027-01-12T00:30Z",
+      "time": "2027-01-12T00:00Z",
+      "gameDate": "2027-01-12T00:00Z",
       "liveInfo": null,
       "winner": null
     },
     {
       "league": "NBA",
-      "home": "New York Knicks",
-      "away": "Denver Nuggets",
+      "home": "Boston Celtics",
+      "away": "Houston Rockets",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -2275,8 +2275,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-12T01:00Z",
-      "gameDate": "2027-01-12T01:00Z",
+      "time": "2027-01-12T02:30Z",
+      "gameDate": "2027-01-12T02:30Z",
       "liveInfo": null,
       "winner": null
     },
@@ -2287,8 +2287,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-12T03:00Z",
-      "gameDate": "2027-01-12T03:00Z",
+      "time": "2027-01-12T03:30Z",
+      "gameDate": "2027-01-12T03:30Z",
       "liveInfo": null,
       "winner": null
     },
@@ -7849,5 +7849,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T19:11:31.364Z"
+  "updatedAt": "2026-12-18T22:54:06.122Z"
 }
