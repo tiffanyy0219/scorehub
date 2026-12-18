@@ -3335,57 +3335,13 @@
     },
     {
       "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "Bayer Leverkusen",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Bayern Munich",
-      "away": "Schalke 04",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "TSG Hoffenheim",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "FC Augsburg",
       "away": "Eintracht Frankfurt",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Cologne",
-      "away": "VfB Stuttgart",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
+      "time": "2027-01-29T19:30Z",
+      "gameDate": "2027-01-29T19:30Z",
       "winner": null
     },
     {
@@ -3395,8 +3351,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
+      "time": "2027-01-30T14:30Z",
+      "gameDate": "2027-01-30T14:30Z",
       "winner": null
     },
     {
@@ -3406,8 +3362,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
+      "time": "2027-01-30T14:30Z",
+      "gameDate": "2027-01-30T14:30Z",
       "winner": null
     },
     {
@@ -3417,8 +3373,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
+      "time": "2027-01-30T14:30Z",
+      "gameDate": "2027-01-30T14:30Z",
       "winner": null
     },
     {
@@ -3428,8 +3384,63 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-01-30T20:00Z",
-      "gameDate": "2027-01-30T20:00Z",
+      "time": "2027-01-30T14:30Z",
+      "gameDate": "2027-01-30T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Schalke 04",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-30T17:30Z",
+      "gameDate": "2027-01-30T17:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "Bayer Leverkusen",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-31T14:30Z",
+      "gameDate": "2027-01-31T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "TSG Hoffenheim",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-31T16:30Z",
+      "gameDate": "2027-01-31T16:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "FC Cologne",
+      "away": "VfB Stuttgart",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-31T18:30Z",
+      "gameDate": "2027-01-31T18:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Werder Bremen",
+      "away": "FC Cologne",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-05T19:30Z",
+      "gameDate": "2027-02-05T19:30Z",
       "winner": null
     },
     {
@@ -3439,8 +3450,63 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
+      "time": "2027-02-06T14:30Z",
+      "gameDate": "2027-02-06T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "SC Freiburg",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-06T14:30Z",
+      "gameDate": "2027-02-06T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "Mainz",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-06T14:30Z",
+      "gameDate": "2027-02-06T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Schalke 04",
+      "away": "1. FC Union Berlin",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-06T14:30Z",
+      "gameDate": "2027-02-06T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "TSG Hoffenheim",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-06T14:30Z",
+      "gameDate": "2027-02-06T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Hamburg SV",
+      "away": "RB Leipzig",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-06T17:30Z",
+      "gameDate": "2027-02-06T17:30Z",
       "winner": null
     },
     {
@@ -3450,41 +3516,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Borussia Mönchengladbach",
-      "away": "SC Freiburg",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "Mainz",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Hamburg SV",
-      "away": "RB Leipzig",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
+      "time": "2027-02-07T14:30Z",
+      "gameDate": "2027-02-07T14:30Z",
       "winner": null
     },
     {
@@ -3494,118 +3527,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Schalke 04",
-      "away": "1. FC Union Berlin",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "VfB Stuttgart",
-      "away": "TSG Hoffenheim",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Werder Bremen",
-      "away": "FC Cologne",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-06T20:00Z",
-      "gameDate": "2027-02-06T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "Bayern Munich",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "VfB Stuttgart",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "Werder Bremen",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Cologne",
-      "away": "Hamburg SV",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Mainz",
-      "away": "Borussia Mönchengladbach",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Bayer Leverkusen",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "Eintracht Frankfurt",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
+      "time": "2027-02-07T16:30Z",
+      "gameDate": "2027-02-07T16:30Z",
       "winner": null
     },
     {
@@ -3615,8 +3538,52 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
+      "time": "2027-02-12T19:30Z",
+      "gameDate": "2027-02-12T19:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "Bayern Munich",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T14:30Z",
+      "gameDate": "2027-02-13T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "VfB Stuttgart",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T14:30Z",
+      "gameDate": "2027-02-13T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Mainz",
+      "away": "Borussia Mönchengladbach",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T14:30Z",
+      "gameDate": "2027-02-13T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Bayer Leverkusen",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T14:30Z",
+      "gameDate": "2027-02-13T14:30Z",
       "winner": null
     },
     {
@@ -3626,63 +3593,41 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
+      "time": "2027-02-13T14:30Z",
+      "gameDate": "2027-02-13T14:30Z",
       "winner": null
     },
     {
       "league": "Bundesliga",
-      "home": "Bayer Leverkusen",
-      "away": "Mainz",
+      "home": "FC Cologne",
+      "away": "Hamburg SV",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-13T17:30Z",
+      "gameDate": "2027-02-13T17:30Z",
       "winner": null
     },
     {
       "league": "Bundesliga",
-      "home": "Bayern Munich",
-      "away": "FC Augsburg",
+      "home": "FC Augsburg",
+      "away": "Werder Bremen",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-14T14:30Z",
+      "gameDate": "2027-02-14T14:30Z",
       "winner": null
     },
     {
       "league": "Bundesliga",
-      "home": "Borussia Mönchengladbach",
-      "away": "FC Cologne",
+      "home": "SC Freiburg",
+      "away": "Eintracht Frankfurt",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "RB Leipzig",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Hamburg SV",
-      "away": "TSG Hoffenheim",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-14T16:30Z",
+      "gameDate": "2027-02-14T16:30Z",
       "winner": null
     },
     {
@@ -3692,8 +3637,19 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-19T19:30Z",
+      "gameDate": "2027-02-19T19:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "FC Augsburg",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-20T14:30Z",
+      "gameDate": "2027-02-20T14:30Z",
       "winner": null
     },
     {
@@ -3703,8 +3659,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-20T14:30Z",
+      "gameDate": "2027-02-20T14:30Z",
       "winner": null
     },
     {
@@ -3714,8 +3670,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-20T14:30Z",
+      "gameDate": "2027-02-20T14:30Z",
       "winner": null
     },
     {
@@ -3725,8 +3681,52 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-20T20:00Z",
-      "gameDate": "2027-02-20T20:00Z",
+      "time": "2027-02-20T14:30Z",
+      "gameDate": "2027-02-20T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "RB Leipzig",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-20T17:30Z",
+      "gameDate": "2027-02-20T17:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Mönchengladbach",
+      "away": "FC Cologne",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-21T14:30Z",
+      "gameDate": "2027-02-21T14:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Hamburg SV",
+      "away": "TSG Hoffenheim",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-21T16:30Z",
+      "gameDate": "2027-02-21T16:30Z",
+      "winner": null
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayer Leverkusen",
+      "away": "Mainz",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-21T18:30Z",
+      "gameDate": "2027-02-21T18:30Z",
       "winner": null
     },
     {
@@ -6546,5 +6546,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-18T14:27:15.399Z"
+  "updatedAt": "2026-12-18T19:14:59.991Z"
 }
