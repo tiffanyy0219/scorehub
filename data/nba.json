@@ -4,12 +4,12 @@
       "league": "NBA",
       "home": "Charlotte Hornets",
       "away": "Portland Trail Blazers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 40,
+      "awayScore": 37,
+      "status": "live",
       "time": "2026-12-19T23:00Z",
       "gameDate": "2026-12-19T23:00Z",
-      "liveInfo": null,
+      "liveInfo": "5:21",
       "winner": null
     },
     {
@@ -7813,5 +7813,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T21:08:38.189Z"
+  "updatedAt": "2026-12-19T23:52:34.180Z"
 }
