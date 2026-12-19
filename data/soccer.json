@@ -2840,17 +2840,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-18T19:30Z",
-      "gameDate": "2026-12-18T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
       "homeScore": null,
@@ -4123,28 +4112,6 @@
       "status": "scheduled",
       "time": "2027-03-13T20:00Z",
       "gameDate": "2027-03-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-18T17:30Z",
-      "gameDate": "2026-12-18T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Lecce",
-      "away": "Internazionale",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-18T19:45Z",
-      "gameDate": "2026-12-18T19:45Z",
       "winner": null
     },
     {
@@ -6546,5 +6513,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-18T22:58:08.702Z"
+  "updatedAt": "2026-12-19T02:01:17.552Z"
 }
