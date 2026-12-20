@@ -4,24 +4,24 @@
       "league": "NBA",
       "home": "Brooklyn Nets",
       "away": "Washington Wizards",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 105,
+      "awayScore": 102,
+      "status": "final",
       "time": "2026-12-20T20:00Z",
       "gameDate": "2026-12-20T20:00Z",
       "liveInfo": null,
-      "winner": null
+      "winner": "home"
     },
     {
       "league": "NBA",
       "home": "Toronto Raptors",
       "away": "Houston Rockets",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 100,
+      "awayScore": 98,
+      "status": "live",
       "time": "2026-12-20T20:30Z",
       "gameDate": "2026-12-20T20:30Z",
-      "liveInfo": null,
+      "liveInfo": "1:45",
       "winner": null
     },
     {
@@ -2174,8 +2174,8 @@
     },
     {
       "league": "NBA",
-      "home": "Portland Trail Blazers",
-      "away": "Orlando Magic",
+      "home": "Golden State Warriors",
+      "away": "Sacramento Kings",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -2186,8 +2186,8 @@
     },
     {
       "league": "NBA",
-      "home": "Golden State Warriors",
-      "away": "Sacramento Kings",
+      "home": "Portland Trail Blazers",
+      "away": "Orlando Magic",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -7650,10 +7650,10 @@
           "0.172"
         ],
         [
-          "Brooklyn Nets",
-          "9",
-          "18",
-          "0.333"
+          "Washington Wizards",
+          "10",
+          "19",
+          "0.345"
         ],
         [
           "Charlotte Hornets",
@@ -7662,7 +7662,7 @@
           "0.333"
         ],
         [
-          "Washington Wizards",
+          "Brooklyn Nets",
           "10",
           "18",
           "0.357"
@@ -7837,5 +7837,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T19:39:09.580Z"
+  "updatedAt": "2026-12-20T22:52:28.803Z"
 }
