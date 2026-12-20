@@ -4,9 +4,9 @@
       "league": "EPL",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "live",
       "time": "2026-12-20T14:00Z",
       "gameDate": "2026-12-20T14:00Z",
       "winner": null
@@ -26,9 +26,9 @@
       "league": "EPL",
       "home": "Sunderland",
       "away": "Crystal Palace",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
       "time": "2026-12-20T14:00Z",
       "gameDate": "2026-12-20T14:00Z",
       "winner": null
@@ -6326,5 +6326,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-20T10:27:56.526Z"
+  "updatedAt": "2026-12-20T15:50:44.113Z"
 }
