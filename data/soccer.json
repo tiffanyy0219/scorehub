@@ -2,61 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T12:30Z",
-      "gameDate": "2026-12-19T12:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T15:00Z",
-      "gameDate": "2026-12-19T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T15:00Z",
-      "gameDate": "2026-12-19T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T15:00Z",
-      "gameDate": "2026-12-19T15:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T17:30Z",
-      "gameDate": "2026-12-19T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
       "homeScore": null,
@@ -1542,50 +1487,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T13:00Z",
-      "gameDate": "2026-12-19T13:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Valencia",
-      "away": "Espanyol",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T15:15Z",
-      "gameDate": "2026-12-19T15:15Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T17:30Z",
-      "gameDate": "2026-12-19T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T20:00Z",
-      "gameDate": "2026-12-19T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Rayo Vallecano",
       "away": "Málaga",
       "homeScore": null,
@@ -2840,61 +2741,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T14:30Z",
-      "gameDate": "2026-12-19T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T14:30Z",
-      "gameDate": "2026-12-19T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Mainz",
-      "away": "FC Cologne",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T14:30Z",
-      "gameDate": "2026-12-19T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SV Elversberg",
-      "away": "Hamburg SV",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T14:30Z",
-      "gameDate": "2026-12-19T14:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T17:30Z",
-      "gameDate": "2026-12-19T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "Bundesliga",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "homeScore": null,
@@ -4112,39 +3958,6 @@
       "status": "scheduled",
       "time": "2027-03-13T20:00Z",
       "gameDate": "2027-03-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T14:00Z",
-      "gameDate": "2026-12-19T14:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Como",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T17:00Z",
-      "gameDate": "2026-12-19T17:00Z",
-      "winner": null
-    },
-    {
-      "league": "Serie A",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-19T19:45Z",
-      "gameDate": "2026-12-19T19:45Z",
       "winner": null
     },
     {
@@ -6513,5 +6326,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-19T23:56:31.945Z"
+  "updatedAt": "2026-12-20T04:38:28.339Z"
 }
