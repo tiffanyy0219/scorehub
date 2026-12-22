@@ -1685,17 +1685,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Valencia",
-      "away": "Málaga",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-09T17:30Z",
-      "gameDate": "2027-01-09T17:30Z",
-      "winner": null
-    },
-    {
-      "league": "La Liga",
       "home": "Real Madrid",
       "away": "Levante",
       "homeScore": null,
@@ -1720,6 +1709,17 @@
       "league": "La Liga",
       "home": "Espanyol",
       "away": "Real Betis",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-01-10T15:15Z",
+      "gameDate": "2027-01-10T15:15Z",
+      "winner": null
+    },
+    {
+      "league": "La Liga",
+      "home": "Valencia",
+      "away": "Málaga",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -4578,8 +4578,8 @@
     },
     {
       "league": "Serie A",
-      "home": "Genoa",
-      "away": "Parma",
+      "home": "Fiorentina",
+      "away": "Sassuolo",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -4622,8 +4622,8 @@
     },
     {
       "league": "Serie A",
-      "home": "Fiorentina",
-      "away": "Sassuolo",
+      "home": "Genoa",
+      "away": "Parma",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -6645,5 +6645,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-22T07:14:54.605Z"
+  "updatedAt": "2026-12-22T15:10:59.328Z"
 }
