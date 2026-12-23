@@ -7639,9 +7639,9 @@
         ],
         [
           "Washington Wizards",
-          "10",
+          "11",
           "19",
-          "0.345"
+          "0.367"
         ],
         [
           "Charlotte Hornets",
@@ -7654,6 +7654,12 @@
           "11",
           "18",
           "0.379"
+        ],
+        [
+          "Toronto Raptors",
+          "12",
+          "17",
+          "0.414"
         ],
         [
           "Chicago Bulls",
@@ -7674,12 +7680,6 @@
           "0.433"
         ],
         [
-          "Toronto Raptors",
-          "12",
-          "16",
-          "0.429"
-        ],
-        [
           "New York Knicks",
           "15",
           "14",
@@ -7693,9 +7693,9 @@
         ],
         [
           "Detroit Pistons",
-          "16",
+          "17",
           "12",
-          "0.571"
+          "0.586"
         ],
         [
           "Atlanta Hawks",
@@ -7757,22 +7757,22 @@
           "0.258"
         ],
         [
-          "Phoenix Suns",
+          "Oklahoma City Thunder",
           "15",
           "14",
           "0.517"
         ],
         [
-          "Oklahoma City Thunder",
-          "15",
-          "13",
-          "0.536"
-        ],
-        [
           "Golden State Warriors",
           "15",
-          "13",
-          "0.536"
+          "14",
+          "0.517"
+        ],
+        [
+          "Phoenix Suns",
+          "15",
+          "14",
+          "0.517"
         ],
         [
           "Denver Nuggets",
@@ -7781,16 +7781,16 @@
           "0.556"
         ],
         [
-          "Dallas Mavericks",
-          "16",
-          "11",
-          "0.593"
-        ],
-        [
           "Portland Trail Blazers",
           "17",
           "12",
           "0.586"
+        ],
+        [
+          "Dallas Mavericks",
+          "17",
+          "11",
+          "0.607"
         ],
         [
           "Memphis Grizzlies",
@@ -7825,5 +7825,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T01:10:33.571Z"
+  "updatedAt": "2026-12-23T07:23:27.823Z"
 }
