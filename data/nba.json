@@ -4,13 +4,13 @@
       "league": "NBA",
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 91,
+      "awayScore": 93,
+      "status": "final",
       "time": "2026-12-25T17:00Z",
       "gameDate": "2026-12-25T17:00Z",
       "liveInfo": null,
-      "winner": null
+      "winner": "away"
     },
     {
       "league": "NBA",
@@ -7706,8 +7706,8 @@
         [
           "New York Knicks",
           "15",
-          "15",
-          "0.500"
+          "16",
+          "0.484"
         ],
         [
           "Orlando Magic",
@@ -7842,12 +7842,12 @@
         ],
         [
           "San Antonio Spurs",
-          "26",
+          "27",
           "6",
-          "0.813"
+          "0.818"
         ]
       ]
     }
   ],
-  "updatedAt": "2026-12-25T14:45:10.199Z"
+  "updatedAt": "2026-12-25T20:16:38.977Z"
 }
