@@ -7753,9 +7753,9 @@
         ],
         [
           "Philadelphia 76ers",
-          "19",
+          "20",
           "11",
-          "0.633"
+          "0.645"
         ],
         [
           "Miami Heat",
@@ -7807,8 +7807,8 @@
         [
           "Golden State Warriors",
           "15",
-          "15",
-          "0.500"
+          "16",
+          "0.484"
         ],
         [
           "Phoenix Suns",
@@ -7818,15 +7818,9 @@
         ],
         [
           "Oklahoma City Thunder",
-          "16",
+          "17",
           "14",
-          "0.533"
-        ],
-        [
-          "Denver Nuggets",
-          "16",
-          "12",
-          "0.571"
+          "0.548"
         ],
         [
           "Portland Trail Blazers",
@@ -7835,22 +7829,28 @@
           "0.567"
         ],
         [
+          "Denver Nuggets",
+          "17",
+          "12",
+          "0.586"
+        ],
+        [
           "Dallas Mavericks",
           "18",
           "11",
           "0.621"
         ],
         [
-          "Memphis Grizzlies",
+          "Minnesota Timberwolves",
           "21",
           "11",
           "0.656"
         ],
         [
-          "Minnesota Timberwolves",
+          "Memphis Grizzlies",
           "21",
-          "10",
-          "0.677"
+          "11",
+          "0.656"
         ],
         [
           "Houston Rockets",
@@ -7861,8 +7861,8 @@
         [
           "Los Angeles Lakers",
           "23",
-          "7",
-          "0.767"
+          "8",
+          "0.742"
         ],
         [
           "San Antonio Spurs",
@@ -7873,5 +7873,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T00:17:55.297Z"
+  "updatedAt": "2026-12-26T06:18:56.704Z"
 }
