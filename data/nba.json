@@ -4,13 +4,13 @@
       "league": "NBA",
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
-      "homeScore": 13,
-      "awayScore": 8,
-      "status": "live",
+      "homeScore": 123,
+      "awayScore": 113,
+      "status": "final",
       "time": "2026-12-26T18:00Z",
       "gameDate": "2026-12-26T18:00Z",
-      "liveInfo": "7:02",
-      "winner": null
+      "liveInfo": null,
+      "winner": "home"
     },
     {
       "league": "NBA",
@@ -28,12 +28,12 @@
       "league": "NBA",
       "home": "Utah Jazz",
       "away": "Indiana Pacers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 9,
+      "status": "live",
       "time": "2026-12-26T22:00Z",
       "gameDate": "2026-12-26T22:00Z",
-      "liveInfo": null,
+      "liveInfo": "9:06",
       "winner": null
     },
     {
@@ -7687,9 +7687,9 @@
         ],
         [
           "Washington Wizards",
-          "11",
+          "12",
           "20",
-          "0.355"
+          "0.375"
         ],
         [
           "Brooklyn Nets",
@@ -7817,16 +7817,16 @@
           "0.500"
         ],
         [
-          "Oklahoma City Thunder",
+          "Portland Trail Blazers",
           "17",
           "14",
           "0.548"
         ],
         [
-          "Portland Trail Blazers",
+          "Oklahoma City Thunder",
           "17",
-          "13",
-          "0.567"
+          "14",
+          "0.548"
         ],
         [
           "Denver Nuggets",
@@ -7873,5 +7873,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T18:22:35.061Z"
+  "updatedAt": "2026-12-26T22:18:14.577Z"
 }
