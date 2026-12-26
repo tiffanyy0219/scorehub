@@ -4,12 +4,12 @@
       "league": "NBA",
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 13,
+      "awayScore": 8,
+      "status": "live",
       "time": "2026-12-26T18:00Z",
       "gameDate": "2026-12-26T18:00Z",
-      "liveInfo": null,
+      "liveInfo": "7:02",
       "winner": null
     },
     {
@@ -7873,5 +7873,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T13:31:00.674Z"
+  "updatedAt": "2026-12-26T18:22:35.061Z"
 }
