@@ -4,9 +4,9 @@
       "league": "EPL",
       "home": "Coventry City",
       "away": "Chelsea",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "live",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
       "time": "2026-12-27T14:00Z",
       "gameDate": "2026-12-27T14:00Z",
       "winner": null
@@ -6568,5 +6568,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-27T15:17:04.202Z"
+  "updatedAt": "2026-12-27T19:56:45.434Z"
 }
