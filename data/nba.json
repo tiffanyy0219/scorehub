@@ -4,13 +4,13 @@
       "league": "NBA",
       "home": "Houston Rockets",
       "away": "Oklahoma City Thunder",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 102,
+      "awayScore": 119,
+      "status": "final",
       "time": "2026-12-27T20:30Z",
       "gameDate": "2026-12-27T20:30Z",
       "liveInfo": null,
-      "winner": null
+      "winner": "away"
     },
     {
       "league": "NBA",
@@ -40,12 +40,12 @@
       "league": "NBA",
       "home": "New York Knicks",
       "away": "Brooklyn Nets",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 29,
+      "awayScore": 36,
+      "status": "live",
       "time": "2026-12-27T23:00Z",
       "gameDate": "2026-12-27T23:00Z",
-      "liveInfo": null,
+      "liveInfo": "0.1",
       "winner": null
     },
     {
@@ -7800,9 +7800,9 @@
         ],
         [
           "Oklahoma City Thunder",
-          "17",
+          "18",
           "14",
-          "0.548"
+          "0.563"
         ],
         [
           "Denver Nuggets",
@@ -7831,8 +7831,8 @@
         [
           "Houston Rockets",
           "22",
-          "8",
-          "0.733"
+          "9",
+          "0.710"
         ],
         [
           "Los Angeles Lakers",
@@ -7849,5 +7849,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T19:53:05.318Z"
+  "updatedAt": "2026-12-27T23:37:55.467Z"
 }
