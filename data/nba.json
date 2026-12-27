@@ -7668,16 +7668,16 @@
           "0.375"
         ],
         [
-          "Brooklyn Nets",
+          "Toronto Raptors",
           "12",
           "19",
           "0.387"
         ],
         [
-          "Toronto Raptors",
+          "Brooklyn Nets",
           "12",
-          "18",
-          "0.400"
+          "19",
+          "0.387"
         ],
         [
           "Charlotte Hornets",
@@ -7688,8 +7688,8 @@
         [
           "Chicago Bulls",
           "13",
-          "17",
-          "0.433"
+          "18",
+          "0.419"
         ],
         [
           "Cleveland Cavaliers",
@@ -7711,15 +7711,15 @@
         ],
         [
           "Orlando Magic",
-          "15",
+          "16",
           "14",
-          "0.517"
+          "0.533"
         ],
         [
           "Detroit Pistons",
-          "17",
+          "18",
           "13",
-          "0.567"
+          "0.581"
         ],
         [
           "Atlanta Hawks",
@@ -7763,16 +7763,16 @@
           "0.138"
         ],
         [
+          "LA Clippers",
+          "6",
+          "24",
+          "0.200"
+        ],
+        [
           "New Orleans Pelicans",
           "8",
           "25",
           "0.242"
-        ],
-        [
-          "LA Clippers",
-          "6",
-          "23",
-          "0.207"
         ],
         [
           "Utah Jazz",
@@ -7789,8 +7789,8 @@
         [
           "Phoenix Suns",
           "15",
-          "15",
-          "0.500"
+          "16",
+          "0.484"
         ],
         [
           "Portland Trail Blazers",
@@ -7812,9 +7812,9 @@
         ],
         [
           "Dallas Mavericks",
-          "18",
+          "19",
           "11",
-          "0.621"
+          "0.633"
         ],
         [
           "Minnesota Timberwolves",
@@ -7824,9 +7824,9 @@
         ],
         [
           "Memphis Grizzlies",
-          "21",
+          "22",
           "11",
-          "0.656"
+          "0.667"
         ],
         [
           "Houston Rockets",
@@ -7849,5 +7849,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T01:43:44.061Z"
+  "updatedAt": "2026-12-27T07:51:06.654Z"
 }
