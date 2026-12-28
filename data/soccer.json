@@ -2,39 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-27T14:00Z",
-      "gameDate": "2026-12-27T14:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-27T16:30Z",
-      "gameDate": "2026-12-27T16:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-27T19:00Z",
-      "gameDate": "2026-12-27T19:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Hull City",
       "away": "Leeds United",
       "homeScore": null,
@@ -6568,5 +6535,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-27T23:41:48.697Z"
+  "updatedAt": "2026-12-28T03:23:57.294Z"
 }
