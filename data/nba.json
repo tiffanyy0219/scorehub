@@ -2,54 +2,6 @@
   "schedule": [
     {
       "league": "NBA",
-      "home": "Toronto Raptors",
-      "away": "New Orleans Pelicans",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T00:30Z",
-      "gameDate": "2026-12-29T00:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Boston Celtics",
-      "away": "Cleveland Cavaliers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T01:00Z",
-      "gameDate": "2026-12-29T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Phoenix Suns",
-      "away": "Golden State Warriors",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T02:00Z",
-      "gameDate": "2026-12-29T02:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Denver Nuggets",
-      "away": "Minnesota Timberwolves",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T03:30Z",
-      "gameDate": "2026-12-29T03:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
       "home": "Atlanta Hawks",
       "away": "Chicago Bulls",
       "homeScore": null,
@@ -7583,6 +7535,114 @@
       "gameDate": "2027-03-28T02:00Z",
       "liveInfo": null,
       "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Orlando Magic",
+      "away": "New York Knicks",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T16:30Z",
+      "gameDate": "2027-03-28T16:30Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Brooklyn Nets",
+      "away": "Memphis Grizzlies",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T19:00Z",
+      "gameDate": "2027-03-28T19:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Houston Rockets",
+      "away": "Los Angeles Lakers",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T19:00Z",
+      "gameDate": "2027-03-28T19:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "Utah Jazz",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T22:00Z",
+      "gameDate": "2027-03-28T22:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Washington Wizards",
+      "away": "Dallas Mavericks",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T22:00Z",
+      "gameDate": "2027-03-28T22:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "New Orleans Pelicans",
+      "away": "Boston Celtics",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T23:00Z",
+      "gameDate": "2027-03-28T23:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-28T23:30Z",
+      "gameDate": "2027-03-28T23:30Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Phoenix Suns",
+      "away": "Toronto Raptors",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-29T01:00Z",
+      "gameDate": "2027-03-29T01:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Philadelphia 76ers",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-03-29T02:00Z",
+      "gameDate": "2027-03-29T02:00Z",
+      "liveInfo": null,
+      "winner": null
     }
   ],
   "standings": [
@@ -7615,9 +7675,9 @@
         ],
         [
           "Toronto Raptors",
-          "12",
+          "13",
           "19",
-          "0.387"
+          "0.406"
         ],
         [
           "Chicago Bulls",
@@ -7640,8 +7700,8 @@
         [
           "Cleveland Cavaliers",
           "15",
-          "17",
-          "0.469"
+          "18",
+          "0.455"
         ],
         [
           "New York Knicks",
@@ -7681,9 +7741,9 @@
         ],
         [
           "Boston Celtics",
-          "23",
+          "24",
           "8",
-          "0.742"
+          "0.750"
         ]
       ]
     },
@@ -7711,8 +7771,8 @@
         [
           "New Orleans Pelicans",
           "8",
-          "25",
-          "0.242"
+          "26",
+          "0.235"
         ],
         [
           "Utah Jazz",
@@ -7789,5 +7849,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T22:22:20.459Z"
+  "updatedAt": "2026-12-29T04:22:15.432Z"
 }
