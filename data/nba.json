@@ -7781,13 +7781,13 @@
           "0.273"
         ],
         [
-          "Phoenix Suns",
-          "15",
+          "Golden State Warriors",
           "16",
-          "0.484"
+          "17",
+          "0.485"
         ],
         [
-          "Golden State Warriors",
+          "Phoenix Suns",
           "16",
           "16",
           "0.500"
@@ -7807,8 +7807,8 @@
         [
           "Denver Nuggets",
           "18",
-          "12",
-          "0.600"
+          "13",
+          "0.581"
         ],
         [
           "Dallas Mavericks",
@@ -7818,9 +7818,9 @@
         ],
         [
           "Minnesota Timberwolves",
-          "21",
+          "22",
           "12",
-          "0.636"
+          "0.647"
         ],
         [
           "Memphis Grizzlies",
@@ -7849,5 +7849,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T04:22:15.432Z"
+  "updatedAt": "2026-12-29T12:57:54.304Z"
 }
