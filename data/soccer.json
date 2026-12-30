@@ -2,39 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T19:30Z",
-      "gameDate": "2026-12-29T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T19:30Z",
-      "gameDate": "2026-12-29T19:30Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
-      "home": "Everton",
-      "away": "Manchester City",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2026-12-29T20:15Z",
-      "gameDate": "2026-12-29T20:15Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Coventry City",
       "away": "Brentford",
       "homeScore": null,
@@ -6535,5 +6502,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-29T20:47:19.541Z"
+  "updatedAt": "2026-12-30T01:45:50.442Z"
 }
