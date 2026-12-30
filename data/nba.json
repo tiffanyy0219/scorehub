@@ -7646,20 +7646,20 @@
         [
           "Milwaukee Bucks",
           "5",
-          "28",
-          "0.152"
+          "29",
+          "0.147"
+        ],
+        [
+          "Brooklyn Nets",
+          "12",
+          "21",
+          "0.364"
         ],
         [
           "Washington Wizards",
           "12",
           "21",
           "0.364"
-        ],
-        [
-          "Brooklyn Nets",
-          "12",
-          "20",
-          "0.375"
         ],
         [
           "Toronto Raptors",
@@ -7670,23 +7670,23 @@
         [
           "Chicago Bulls",
           "13",
-          "18",
-          "0.419"
+          "19",
+          "0.406"
         ],
         [
           "Charlotte Hornets",
-          "13",
-          "18",
-          "0.419"
-        ],
-        [
-          "Indiana Pacers",
           "14",
           "18",
           "0.438"
         ],
         [
           "Cleveland Cavaliers",
+          "15",
+          "18",
+          "0.455"
+        ],
+        [
+          "Indiana Pacers",
           "15",
           "18",
           "0.455"
@@ -7700,14 +7700,14 @@
         [
           "Orlando Magic",
           "17",
-          "14",
-          "0.548"
+          "15",
+          "0.531"
         ],
         [
           "Atlanta Hawks",
-          "18",
+          "19",
           "13",
-          "0.581"
+          "0.594"
         ],
         [
           "Detroit Pistons",
@@ -7718,14 +7718,14 @@
         [
           "Miami Heat",
           "20",
-          "12",
-          "0.625"
+          "13",
+          "0.606"
         ],
         [
           "Philadelphia 76ers",
-          "21",
+          "22",
           "11",
-          "0.656"
+          "0.667"
         ],
         [
           "Boston Celtics",
@@ -7747,14 +7747,14 @@
         [
           "Sacramento Kings",
           "4",
-          "26",
-          "0.133"
+          "27",
+          "0.129"
         ],
         [
           "LA Clippers",
           "6",
-          "25",
-          "0.194"
+          "26",
+          "0.188"
         ],
         [
           "New Orleans Pelicans",
@@ -7782,15 +7782,9 @@
         ],
         [
           "Portland Trail Blazers",
-          "17",
-          "15",
-          "0.531"
-        ],
-        [
-          "Oklahoma City Thunder",
           "18",
-          "14",
-          "0.563"
+          "15",
+          "0.545"
         ],
         [
           "Denver Nuggets",
@@ -7799,10 +7793,22 @@
           "0.581"
         ],
         [
-          "Dallas Mavericks",
+          "Oklahoma City Thunder",
           "19",
+          "14",
+          "0.576"
+        ],
+        [
+          "Dallas Mavericks",
+          "20",
           "11",
-          "0.633"
+          "0.645"
+        ],
+        [
+          "Memphis Grizzlies",
+          "22",
+          "13",
+          "0.629"
         ],
         [
           "Minnesota Timberwolves",
@@ -7811,31 +7817,25 @@
           "0.647"
         ],
         [
-          "Memphis Grizzlies",
-          "22",
-          "12",
-          "0.647"
-        ],
-        [
           "Houston Rockets",
           "22",
-          "9",
-          "0.710"
+          "10",
+          "0.688"
         ],
         [
           "Los Angeles Lakers",
-          "24",
+          "25",
           "8",
-          "0.750"
+          "0.758"
         ],
         [
           "San Antonio Spurs",
-          "28",
+          "29",
           "6",
-          "0.824"
+          "0.829"
         ]
       ]
     }
   ],
-  "updatedAt": "2026-12-30T01:41:49.161Z"
+  "updatedAt": "2026-12-30T08:43:29.335Z"
 }
