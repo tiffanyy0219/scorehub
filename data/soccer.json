@@ -5837,8 +5837,30 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
+      "time": "2027-02-13T19:45Z",
+      "gameDate": "2027-02-13T19:45Z",
+      "winner": null
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Lorient",
+      "away": "Le Havre AC",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T19:45Z",
+      "gameDate": "2027-02-13T19:45Z",
+      "winner": null
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Troyes",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-02-13T19:45Z",
+      "gameDate": "2027-02-13T19:45Z",
       "winner": null
     },
     {
@@ -5876,17 +5898,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Lorient",
-      "away": "Le Havre AC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
       "home": "Lyon",
       "away": "Lens",
       "homeScore": null,
@@ -5909,24 +5920,13 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Troyes",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "Ligue 1",
       "home": "Toulouse",
       "away": "AS Monaco",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "time": "2027-02-13T20:00Z",
-      "gameDate": "2027-02-13T20:00Z",
+      "time": "2027-02-14T14:00Z",
+      "gameDate": "2027-02-14T14:00Z",
       "winner": null
     },
     {
@@ -6425,5 +6425,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2026-12-31T10:47:21.889Z"
+  "updatedAt": "2026-12-31T18:20:23.210Z"
 }

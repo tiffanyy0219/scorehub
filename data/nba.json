@@ -4,12 +4,12 @@
       "league": "NBA",
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 8,
+      "awayScore": 9,
+      "status": "live",
       "time": "2026-12-31T18:00Z",
       "gameDate": "2026-12-31T18:00Z",
-      "liveInfo": null,
+      "liveInfo": "7:22",
       "winner": null
     },
     {
@@ -7837,5 +7837,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T10:44:03.198Z"
+  "updatedAt": "2026-12-31T18:16:31.690Z"
 }
