@@ -2,78 +2,6 @@
   "schedule": [
     {
       "league": "NBA",
-      "home": "Washington Wizards",
-      "away": "San Antonio Spurs",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-01T22:00Z",
-      "gameDate": "2027-01-01T22:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Detroit Pistons",
-      "away": "Orlando Magic",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-02T00:30Z",
-      "gameDate": "2027-01-02T00:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Toronto Raptors",
-      "away": "LA Clippers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-02T00:30Z",
-      "gameDate": "2027-01-02T00:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Milwaukee Bucks",
-      "away": "Philadelphia 76ers",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-02T01:00Z",
-      "gameDate": "2027-01-02T01:00Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Houston Rockets",
-      "away": "Dallas Mavericks",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-02T01:30Z",
-      "gameDate": "2027-01-02T01:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
-      "home": "Utah Jazz",
-      "away": "Boston Celtics",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-02T02:30Z",
-      "gameDate": "2027-01-02T02:30Z",
-      "liveInfo": null,
-      "winner": null
-    },
-    {
-      "league": "NBA",
       "home": "Charlotte Hornets",
       "away": "Cleveland Cavaliers",
       "homeScore": null,
@@ -7643,6 +7571,54 @@
       "gameDate": "2027-04-01T02:00Z",
       "liveInfo": null,
       "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "Boston Celtics",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-04-01T23:00Z",
+      "gameDate": "2027-04-01T23:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Orlando Magic",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-04-01T23:00Z",
+      "gameDate": "2027-04-01T23:00Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "New York Knicks",
+      "away": "Charlotte Hornets",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-04-01T23:30Z",
+      "gameDate": "2027-04-01T23:30Z",
+      "liveInfo": null,
+      "winner": null
+    },
+    {
+      "league": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "time": "2027-04-02T01:30Z",
+      "gameDate": "2027-04-02T01:30Z",
+      "liveInfo": null,
+      "winner": null
     }
   ],
   "standings": [
@@ -7664,8 +7640,8 @@
         [
           "Washington Wizards",
           "12",
-          "22",
-          "0.353"
+          "23",
+          "0.343"
         ],
         [
           "Brooklyn Nets",
@@ -7842,12 +7818,12 @@
         ],
         [
           "San Antonio Spurs",
-          "30",
+          "31",
           "6",
-          "0.833"
+          "0.838"
         ]
       ]
     }
   ],
-  "updatedAt": "2027-01-01T20:35:01.560Z"
+  "updatedAt": "2027-01-02T01:39:57.829Z"
 }

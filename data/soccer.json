@@ -2,17 +2,6 @@
   "schedule": [
     {
       "league": "EPL",
-      "home": "Leeds United",
-      "away": "Everton",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "time": "2027-01-01T20:00Z",
-      "gameDate": "2027-01-01T20:00Z",
-      "winner": null
-    },
-    {
-      "league": "EPL",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United",
       "homeScore": null,
@@ -6425,5 +6414,5 @@
       "winner": null
     }
   ],
-  "updatedAt": "2027-01-01T20:38:43.302Z"
+  "updatedAt": "2027-01-02T01:44:01.120Z"
 }
